@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+/* =========================
+   SIGNATURE FONT
+========================= */
+
+@font-face {
+  font-family: "SignatureFont";
+  src: url("./assets/fonts/BrittanySignature.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* =========================
+   TAILWIND THEME
+========================= */
+
+@theme {
+  --color-navy: #0b1a33;
+  --color-navy-light: #10213e;
+  --color-gold: #c9a15a;
+  --color-gold-light: #d9bc85;
+  --color-cream: #f7f5f1;
+  --color-body-gray: #6b7280;
+  --color-star: #f5a623;
+
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Poppins", sans-serif;
+  --font-script: "Great Vibes", cursive;
+
+  --font-signature: "SignatureFont", cursive;
+}
+
+/* =========================
+   GLOBAL
+========================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 90px;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #1a1a1a;
+  overflow-x: hidden;
+}
+
+/* =========================
+   SIGNATURE FONT CLASS
+========================= */
+
+.font-signature {
+  font-family: var(--font-signature);
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container-x {
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .container-x {
+    padding-inline: 2.5rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container-x {
+    padding-inline: 4rem;
+  }
+}
+
+/* =========================
+   SCRIPT LABEL
+========================= */
+
+.script-label {
+  font-family: var(--font-script);
+  color: var(--color-gold);
+  font-size: 2.25rem;
+  line-height: 1;
+}
+
+/* =========================
+   SECTION HEADING
+========================= */
+
+.section-heading {
+  font-family: var(--font-serif);
+  color: var(--color-navy);
+  font-weight: 600;
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold);
+  border-radius: 999px;
+}
